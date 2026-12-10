@@ -1,0 +1,56 @@
+DOCTOR DOOM PORTAL VIDEO — SOURCE & LICENSING
+=============================================
+
+STATUS: PLACEHOLDER IN USE. No real Doctor Doom footage is included.
+
+Why
+---
+Doctor Doom is a Marvel / Disney property. Every film, series, game and
+trailer clip of the character is copyrighted, and no officially downloadable
+or openly licensed (CC / public-domain) Doctor Doom video exists. Wikimedia
+Commons' "Doctor Doom" category contains only cosplay photographs, no video.
+Ripping clips from YouTube / Instagram / films would violate platform terms
+and copyright, so it was not done.
+
+What the app does now
+---------------------
+* assets/doom/doom_loop.mp4 is intentionally ABSENT.
+* The app falls back to assets/doom/doom_placeholder.mp4, a 6 s seamless loop
+  procedurally animated (push-in, torch flicker, drifting emerald smoke,
+  pulsing eye glow, rising embers) from placeholder_sorcerer.jpg.
+* placeholder_sorcerer.jpg is an ORIGINAL AI-generated image of a generic
+  hooded, iron-masked sorcerer (generated for this project; not Marvel's
+  character). Each frame carries the label
+  "PLACEHOLDER - add assets/doom/doom_loop.mp4".
+
+What YOU need to provide
+------------------------
+Save a clip you have the right to use as:
+
+    assets/doom/doom_loop.mp4
+
+Recommended:
+* Doctor Doom clearly framed, face/mask roughly centred (chest-up works best).
+* 16:9 (other ratios are centre-cropped to 16:9 automatically).
+* 5–15 seconds, 24–30 fps, 720p or 1080p, H.264 MP4.
+* Continuous subtle motion (cloak, smoke, slow camera move). The player
+  cross-fades the last 15 frames into the first 15 for a seamless loop.
+* Dark background reads best inside the glowing green portal.
+
+Possible lawful sources: footage you own or licensed, official press/EPK kits
+whose terms permit your use, or your own cosplay/VFX recording.
+No code change is needed — restart the app and it uses doom_loop.mp4.
+
+Other assets
+------------
+* assets/models/hand_landmarker.task — Google MediaPipe HandLandmarker
+  (float16, "latest"), from
+  https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/latest/hand_landmarker.task
+  Apache License 2.0.
+* assets/fonts/script_font.ttf — "Great Vibes" by Robert Leuschke (TypeSETit),
+  from https://github.com/google/fonts/tree/main/ofl/greatvibes
+  SIL Open Font License 1.1 (see assets/fonts/OFL.txt). Used for the
+  handwritten lines ("hell answers to me", "for i am"); the final "DOOM" title
+  uses a locally installed serif display font (Georgia Bold / Times Bold,
+  falling back to script_font.ttf if unavailable).
+* assets/generated/*.png — generated procedurally by mandala_generator.py.

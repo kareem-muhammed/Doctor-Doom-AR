@@ -1,0 +1,7 @@
+opencv-python>=4.9
+mediapipe>=0.10.14
+numpy>=1.26
+pillow>=10.0
+sounddevice>=0.5
+# optional, enables .mp3 / .ogg / .flac custom themes in assets/audio/
+miniaudio>=1.60

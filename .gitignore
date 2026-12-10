@@ -1,0 +1,20 @@
+# Python / Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Logs & temporary captures
+logs/
+
+# User-supplied personal/copyrighted media (never committed)
+assets/doom/doom_loop.mp4
+assets/audio/doom_theme.*
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.swp
